@@ -1,176 +1,182 @@
-![Ankita Nandy](https://capsule-render.vercel.app/api?type=waving&color=0:090B16,35:171B35,70:30245A,100:111827&height=220&section=header&text=ANKITA%20NANDY&fontSize=52&fontColor=E6E9FF&fontAlignY=38&desc=AI%20%7C%20SOFTWARE%20ENGINEERING%20%7C%20BUILDING%20WITH%20PURPOSE&descSize=13&descAlignY=58&animation=twinkling)
+<div align="center">
 
-![Typing animation](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2200&pause=700&color=9D8CFF&center=true&vCenter=true&width=700&lines=Computer+Science+Engineering+Student;Exploring+AI+%26+Generative+AI;Building+Products+That+Matter;Microsoft+Student+Ambassador;Learn+%E2%80%A2+Build+%E2%80%A2+Ship+%E2%80%A2+Repeat)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090B16,35:171B35,70:30245A,100:111827&height=230&section=header&text=ANKITA%20NANDY&fontSize=54&fontColor=E6E9FF&fontAlignY=38&desc=AI%20%E2%80%A2%20SOFTWARE%20ENGINEERING%20%E2%80%A2%20PRODUCT%20BUILDING&descSize=14&descAlignY=60&animation=twinkling" width="100%" alt="Ankita Nandy — AI, software engineering and product building"/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-ankita06nandy-161B2E?style=for-the-badge&logo=github)](https://github.com/ankita06nandy)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-161B2E?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ankita06nandy/)
-![Profile Views](https://komarev.com/ghpvc/?username=ankita06nandy&style=for-the-badge&color=7866D5)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2400&pause=900&color=BB9AF7&center=true&vCenter=true&width=760&lines=COMPUTER+SCIENCE+ENGINEERING+STUDENT;EXPLORING+AI+%26+GENERATIVE+AI;BUILDING+SOFTWARE+WITH+PURPOSE;LEARN+%E2%80%A2+BUILD+%E2%80%A2+SHIP+%E2%80%A2+REPEAT" alt="Animated introduction"/>
 
----
+<br/>
 
-## `01` / SYSTEM PROFILE
+<a href="https://github.com/ankita06nandy"><img src="https://img.shields.io/badge/GitHub-ankita06nandy-171B35?style=for-the-badge&logo=github&logoColor=E6E9FF" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/ankita06nandy/"><img src="https://img.shields.io/badge/LinkedIn-LET'S_CONNECT-30245A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<img src="https://komarev.com/ghpvc/?username=ankita06nandy&style=for-the-badge&color=7866D5" alt="Profile views"/>
 
-```bash
-ankita@github:~$ whoami
+✧ ━━━━━━━━━━━━━━━━━━━ ☾ ━━━━━━━━━━━━━━━━━━━ ✧
 
-Computer Science Engineering student.
-Developer interested in AI, software engineering,
-and building technology with real-world impact.
+</div>
 
-CURRENT MODE  → Learn • Build • Ship • Improve
-FOCUS         → AI + Software Product Development
-MINDSET       → Understand the problem. Build the solution.
-```
+## ✧ ABOUT ME
 
-I'm a Computer Science Engineering student who enjoys turning ideas into working applications. My interests span AI-powered products, web development, Generative AI, and engineering solutions for social impact.
+Hey! I'm **Ankita Nandy**, a Computer Science and Engineering student who enjoys building at the intersection of **Artificial Intelligence, software development, and real-world problem solving**.
 
-- 🔭 Building AI applications and social-impact technology.
-- 🧠 Exploring Deep Learning, Generative AI and practical AI engineering.
-- 👩‍💻 Microsoft Student Ambassador — GNIT Chapter.
-- 🚀 Interested in software engineering and product development.
-- ⚡ Learn by building, experiment often, improve continuously.
+I like taking an idea from a rough concept to a working product — exploring the technology, shaping the experience, and figuring things out along the way. I'm especially interested in AI-powered applications, Generative AI, Deep Learning, and meaningful software products.
 
----
+- 🎓 B.Tech in Computer Science & Engineering — GNIT
+- 🤖 Exploring AI, Generative AI, Deep Learning and intelligent applications
+- 💻 Building web applications and software projects
+- 🌱 Content Lead — Microsoft Student Ambassador, GNIT Chapter
+- ✨ Curious by default. I learn by researching, experimenting and building.
 
-## `02` / TECHNICAL ARSENAL
+<div align="center">
 
-**Languages**
+✧ ━━━━━━━━━━━━━━━━━━━ ☾ ━━━━━━━━━━━━━━━━━━━ ✧
 
-![Languages](https://skillicons.dev/icons?i=python,cpp,c,js&theme=dark)
+</div>
 
-**Development**
+## ✧ TECHNOLOGIES & TOOLS
 
-![Development](https://skillicons.dev/icons?i=html,css,react,vite,nodejs,express&theme=dark)
+<div align="center">
 
-**AI / Data / Tools**
+**PROGRAMMING LANGUAGES**
 
-![Tools](https://skillicons.dev/icons?i=tensorflow,pytorch,mongodb,mysql,git,github,vscode&theme=dark)
+<img src="https://skillicons.dev/icons?i=python,cpp,c,js&theme=dark" alt="Python, C++, C and JavaScript"/>
 
-![GenAI](https://img.shields.io/badge/Generative%20AI-Exploring-30245A?style=flat-square)
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-Exploring-30245A?style=flat-square)
-![Streamlit](https://img.shields.io/badge/Streamlit-Projects-30245A?style=flat-square&logo=streamlit)
+**WEB DEVELOPMENT**
 
----
+<img src="https://skillicons.dev/icons?i=html,css,react,vite,nodejs,express&theme=dark" alt="HTML, CSS, React, Vite, Node.js and Express"/>
 
-## `03` / SELECTED ENGINEERING PROJECTS
+**AI, DATA & DEVELOPER TOOLS**
 
-### 01 — NIRBHAYMIND
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,mongodb,mysql,git,github,vscode&theme=dark" alt="TensorFlow, PyTorch, MongoDB, MySQL, Git, GitHub and VS Code"/>
 
-[![NirbhayMind](https://github-readme-stats.vercel.app/api/pin/?username=ankita06nandy&repo=NirbhayMind&theme=tokyonight&hide_border=true&bg_color=0D1117)](https://github.com/ankita06nandy/NirbhayMind)
+<img src="https://img.shields.io/badge/Generative%20AI-Exploring-30245A?style=flat-square" alt="Generative AI"/>
+<img src="https://img.shields.io/badge/Deep%20Learning-Exploring-30245A?style=flat-square" alt="Deep Learning"/>
+<img src="https://img.shields.io/badge/Streamlit-Projects-30245A?style=flat-square&logo=streamlit" alt="Streamlit"/>
 
-**AI-powered dynamic mental health monitoring and distress prediction system for victims of atrocities.**
+</div>
 
-- NLP, sentiment and emotion analysis.
-- Dynamic distress scoring and longitudinal trend tracking.
-- Early-warning alerts and human-led support workflow.
+<div align="center">
 
-`AI / NLP` `React` `Vite` `Node.js` `Express`
+✧ ━━━━━━━━━━━━━━━━━━━ ☾ ━━━━━━━━━━━━━━━━━━━ ✧
 
-[Repository](https://github.com/ankita06nandy/NirbhayMind)
+</div>
 
-### 02 — RIGHTSQUEST
+## ✧ FEATURED PROJECTS
 
-[![RightsQuest](https://github-readme-stats.vercel.app/api/pin/?username=ankita06nandy&repo=RightsQuest&theme=tokyonight&hide_border=true&bg_color=0D1117)](https://github.com/ankita06nandy/RightsQuest)
+A few things I've been learning, experimenting with, and building.
 
-**Making disability rights easier to understand through practical experiences and accessible resources.**
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-- Real-life simulations.
-- Rights and resource library.
-- Smart progress tracking.
-- Community and support features.
+<h3 align="center">NIRBHAYMIND</h3>
+<p align="center"><a href="https://github.com/ankita06nandy/NirbhayMind"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ankita06nandy&repo=NirbhayMind&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="NirbhayMind repository card"/></a></p>
 
-`React` `Vite` `Express` `MongoDB`
+An AI-assisted distress monitoring and well-being platform focused on identifying distress patterns and supporting timely, human-led intervention.
 
-[Repository](https://github.com/ankita06nandy/RightsQuest) · [Live Demo](https://rights-quest-dun.vercel.app/)
+**Built with:** React · Vite · Node.js · Express · AI/NLP
 
-### 03 — MANRAKSHA
+<p align="center"><a href="https://github.com/ankita06nandy/NirbhayMind">EXPLORE PROJECT ↗</a></p>
 
-[![ManRaksha](https://github-readme-stats.vercel.app/api/pin/?username=ankita06nandy&repo=ManRaksha&theme=tokyonight&hide_border=true&bg_color=0D1117)](https://github.com/ankita06nandy/ManRaksha)
+</td>
+<td width="50%" valign="top">
 
-**An AI-based predictive personnel stress and welfare monitoring project.**
+<h3 align="center">RIGHTSQUEST</h3>
+<p align="center"><a href="https://github.com/ankita06nandy/RightsQuest"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ankita06nandy&repo=RightsQuest&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="RightsQuest repository card"/></a></p>
 
-- Component-based frontend development.
-- Vite-based development workflow.
-- Iterative implementation and interface refinement.
+A digital platform that makes disability rights and accessibility information easier to understand through practical, approachable experiences.
 
-`React` `Vite` `JavaScript` `CSS`
+**Built with:** React · Vite · Express · MongoDB
 
-[Repository](https://github.com/ankita06nandy/ManRaksha)
+<p align="center"><a href="https://github.com/ankita06nandy/RightsQuest">EXPLORE PROJECT ↗</a> · <a href="https://rights-quest-dun.vercel.app/">LIVE DEMO ↗</a></p>
 
-### 04 — GIT BUDDY AI
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-[![Git Buddy AI](https://github-readme-stats.vercel.app/api/pin/?username=ankita06nandy&repo=gitbuddy_ai&theme=tokyonight&hide_border=true&bg_color=0D1117)](https://github.com/ankita06nandy/gitbuddy_ai)
+<h3 align="center">MANRAKSHA</h3>
+<p align="center"><a href="https://github.com/ankita06nandy/ManRaksha"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ankita06nandy&repo=ManRaksha&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="ManRaksha repository card"/></a></p>
 
-**An AI-powered Git and GitHub learning companion.**
+A technology project exploring personnel stress and welfare monitoring, with a focus on a clear, accessible user experience.
 
-- Streamlit-based application.
-- Gemini 2.5 Flash integration.
-- Built as an AI EmpowerHer capstone project.
+**Built with:** React · Vite · JavaScript · CSS
 
-`Python` `Streamlit` `Gemini API` `GenAI`
+<p align="center"><a href="https://github.com/ankita06nandy/ManRaksha">EXPLORE PROJECT ↗</a></p>
 
-[Repository](https://github.com/ankita06nandy/gitbuddy_ai)
+</td>
+<td width="50%" valign="top">
 
----
+<h3 align="center">GIT BUDDY AI</h3>
+<p align="center"><a href="https://github.com/ankita06nandy/gitbuddy_ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ankita06nandy&repo=gitbuddy_ai&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Git Buddy AI repository card"/></a></p>
 
-## `04` / GITHUB TELEMETRY
+An AI-powered Git and GitHub learning companion designed to make version-control concepts and workflows easier to explore.
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ankita06nandy&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9D8CFF&icon_color=BB9AF7&text_color=C0CAF5&rank_icon=github)
+**Built with:** Python · Streamlit · Gemini API
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ankita06nandy&theme=tokyonight&hide_border=true&background=0D1117&ring=9D8CFF&fire=BB9AF7&currStreakLabel=9D8CFF)
+<p align="center"><a href="https://github.com/ankita06nandy/gitbuddy_ai">EXPLORE PROJECT ↗</a></p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ankita06nandy&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9D8CFF&text_color=C0CAF5)
+</td>
+</tr>
+</table>
 
-### Contribution Activity
+<div align="center">
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ankita06nandy&bg_color=0D1117&color=C0CAF5&line=9D8CFF&point=BB9AF7&area=true&hide_border=true)
+✧ ━━━━━━━━━━━━━━━━━━━ ☾ ━━━━━━━━━━━━━━━━━━━ ✧
 
-![Contribution Snake](https://raw.githubusercontent.com/ankita06nandy/ankita06nandy/output/github-contribution-grid-snake-dark.svg)
+</div>
 
----
+## ✧ LEARNING & COMMUNITY
 
-## `05` / RECOGNITION & COMMUNITY
-
-![Microsoft](https://img.shields.io/badge/Microsoft-Student%20Ambassador-24243E?style=for-the-badge&logo=microsoft&logoColor=white)
-![GNIT](https://img.shields.io/badge/Community-GNIT%20Chapter-24243E?style=for-the-badge&logo=github&logoColor=white)
-
-- **Microsoft Student Ambassadors — GNIT Chapter:** Community initiatives, technical learning campaigns, student engagement and event coordination.
+- **Microsoft Student Ambassador — GNIT Chapter:** Content leadership, student engagement, technical learning initiatives and community activities.
 - **Microsoft Learn:** Phase 2 Data Science learning path.
 - **EY + Microsoft:** AI Skills Passport.
-- **AICTE EduSkills:** Virtual internship in Generative AI, Deep Learning and Language Models.
-- **St. Xavier's College (Autonomous), Kolkata:** Python Programming.
+- **AICTE EduSkills:** Virtual internship covering Generative AI, Deep Learning and Language Models.
 - **Bharat Unnati:** AI Fellowship.
+- **St. Xavier's College (Autonomous), Kolkata:** Python Programming.
 
----
+<div align="center">
 
-## `06` / THE NEXT COMMIT
+✧ ━━━━━━━━━━━━━━━━━━━ ☾ ━━━━━━━━━━━━━━━━━━━ ✧
 
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Ankita Nandy"
-        self.interests = [
-            "AI",
-            "Software Engineering",
-            "Product Building"
-        ]
-        self.current_mode = "Learning and building"
+</div>
 
-    def next_step(self):
-        return "Build something meaningful."
+## ✧ GITHUB ACTIVITY
 
-while True:
-    learn()
-    build()
-    experiment()
-    improve()
-```
+<div align="center">
 
-### Let's connect and build something meaningful.
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ankita06nandy&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BB9AF7&icon_color=9D8CFF&text_color=C0CAF5&rank_icon=github" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankita06nandy&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BB9AF7&text_color=C0CAF5" alt="Most used languages"/>
 
-[![LinkedIn](https://img.shields.io/badge/Let's%20Connect-LinkedIn-9D8CFF?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ankita06nandy/)
-[![GitHub](https://img.shields.io/badge/Explore%20My%20Work-GitHub-BB9AF7?style=for-the-badge&logo=github)](https://github.com/ankita06nandy)
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ankita06nandy&theme=tokyonight&hide_border=true&background=0D1117&ring=9D8CFF&fire=BB9AF7&currStreakLabel=BB9AF7" alt="GitHub contribution streak" width="70%"/>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:30245A,50:171B35,100:090B16&height=120&section=footer&animation=twinkling)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ankita06nandy&bg_color=0D1117&color=C0CAF5&line=9D8CFF&point=BB9AF7&area=true&hide_border=true" width="100%" alt="GitHub activity graph"/>
 
-*Designed with intent. Built with curiosity. Improved one commit at a time.*
+<img src="https://raw.githubusercontent.com/ankita06nandy/ankita06nandy/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation"/>
+
+</div>
+
+<div align="center">
+
+✧ ━━━━━━━━━━━━━━━━━━━ ☾ ━━━━━━━━━━━━━━━━━━━ ✧
+
+</div>
+
+## ✧ THE NEXT COMMIT
+
+<p align="center">
+<strong>LEARN → BUILD → EXPERIMENT → IMPROVE</strong><br/>
+<em>Make an idea real. Make the next version better.</em>
+</p>
+
+<div align="center">
+
+### LET'S CONNECT & BUILD SOMETHING MEANINGFUL
+
+<a href="https://www.linkedin.com/in/ankita06nandy/"><img src="https://img.shields.io/badge/LinkedIn-Connect-30245A?style=for-the-badge&logo=linkedin" alt="Connect on LinkedIn"/></a>
+<a href="https://github.com/ankita06nandy"><img src="https://img.shields.io/badge/GitHub-Follow-171B35?style=for-the-badge&logo=github" alt="Follow on GitHub"/></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:30245A,50:171B35,100:090B16&height=125&section=footer&animation=twinkling" width="100%" alt="Purple animated footer"/>
+
+*Curiosity in mind. Ideas in motion. One commit at a time.*
+
+</div>
