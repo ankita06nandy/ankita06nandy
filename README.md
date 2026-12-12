@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ankita06nandy/ankita06nandy/main/assets/pixel-art-header.svg" width="100%" alt="Ankita's purple pixel-art coding corner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090B16,35:171B35,70:30245A,100:111827&height=210&section=header&text=ANKITA%20NANDY&fontSize=54&fontColor=E6E9FF&fontAlignY=38&desc=AI%20%E2%80%A2%20SOFTWARE%20ENGINEERING%20%E2%80%A2%20PRODUCT%20BUILDING&descSize=14&descAlignY=60&animation=twinkling" width="100%" alt="Ankita Nandy — AI, software engineering and product building"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2400&pause=900&color=BB9AF7&center=true&vCenter=true&width=760&lines=COMPUTER+SCIENCE+ENGINEERING+STUDENT;EXPLORING+AI+%26+GENERATIVE+AI;BUILDING+SOFTWARE+WITH+PURPOSE;LEARN+%E2%80%A2+BUILD+%E2%80%A2+SHIP+%E2%80%A2+REPEAT" alt="Animated introduction"/>
 
@@ -69,7 +69,7 @@ A few things I've been learning, experimenting with, and building.
 <td width="50%" valign="top">
 
 <h3 align="center">NIRBHAYMIND</h3>
-<p align="center"><img src="https://raw.githubusercontent.com/ankita06nandy/ankita06nandy/main/assets/nirbhaymind.svg" width="100%" alt="NirbhayMind project illustration"/></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ankita06nandy/NirbhayMind/main/frontend/public/nirbhaymind_logo.png" width="112" alt="NirbhayMind original project logo"/></p>
 <p align="center"><a href="https://github.com/ankita06nandy/NirbhayMind"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ankita06nandy&repo=NirbhayMind&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="NirbhayMind repository card"/></a></p>
 
 An AI-assisted distress monitoring and well-being platform focused on identifying distress patterns and supporting timely, human-led intervention.
@@ -82,7 +82,6 @@ An AI-assisted distress monitoring and well-being platform focused on identifyin
 <td width="50%" valign="top">
 
 <h3 align="center">RIGHTSQUEST</h3>
-<p align="center"><img src="https://raw.githubusercontent.com/ankita06nandy/ankita06nandy/main/assets/rightsquest.svg" width="100%" alt="RightsQuest project illustration"/></p>
 <p align="center"><a href="https://github.com/ankita06nandy/RightsQuest"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ankita06nandy&repo=RightsQuest&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="RightsQuest repository card"/></a></p>
 
 A digital platform that makes disability rights and accessibility information easier to understand through practical, approachable experiences.
@@ -97,7 +96,6 @@ A digital platform that makes disability rights and accessibility information ea
 <td width="50%" valign="top">
 
 <h3 align="center">MANRAKSHA</h3>
-<p align="center"><img src="https://raw.githubusercontent.com/ankita06nandy/ankita06nandy/main/assets/manraksha.svg" width="100%" alt="ManRaksha project illustration"/></p>
 <p align="center"><a href="https://github.com/ankita06nandy/ManRaksha"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ankita06nandy&repo=ManRaksha&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="ManRaksha repository card"/></a></p>
 
 A technology project exploring personnel stress and welfare monitoring, with a focus on a clear, accessible user experience.
@@ -110,7 +108,6 @@ A technology project exploring personnel stress and welfare monitoring, with a f
 <td width="50%" valign="top">
 
 <h3 align="center">GIT BUDDY AI</h3>
-<p align="center"><img src="https://raw.githubusercontent.com/ankita06nandy/ankita06nandy/main/assets/gitbuddy-ai.svg" width="100%" alt="Git Buddy AI project illustration"/></p>
 <p align="center"><a href="https://github.com/ankita06nandy/gitbuddy_ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ankita06nandy&repo=gitbuddy_ai&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Git Buddy AI repository card"/></a></p>
 
 An AI-powered Git and GitHub learning companion designed to make version-control concepts and workflows easier to explore.
